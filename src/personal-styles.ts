@@ -348,13 +348,13 @@ body.personal { background:#192822; color:#201c32; --fg:#201c32; }
  .personal.experience-page .freelance-card { background:rgba(15,22,20,.78); -webkit-backdrop-filter:blur(18px) saturate(120%); backdrop-filter:blur(18px) saturate(120%); border-color:rgba(255,246,232,.15); box-shadow:inset 0 1px 0 rgba(255,248,236,.08),0 14px 36px rgba(6,12,10,.28); }
  .personal.experience-page .freelance-card:is(:hover,:focus-visible) { background:rgba(18,27,24,.90); border-color:rgba(235,176,124,.55); }
  .personal .ambient-calendar {
-  color:rgba(245,238,224,.84); background:rgba(13,20,18,.32); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+  color:#eff0dc; background:rgba(13,20,18,.32); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
   border:1px solid rgba(255,246,232,.14);
-  --hm0:rgba(255,246,232,.08); --hm1:#2b6f6c; --hm2:#4c9a8d; --hm3:#c8a87e; --hm4:#e99a5d;
+  --hm0:#bdd0b026; --hm1:#526a4b; --hm2:#7d9d6f; --hm3:#aec28d; --hm4:#e6be8c;
  }
  .personal .ambient-calendar:hover,.personal .ambient-calendar:focus-visible {
-  color:#fff8ee; background:rgba(13,20,18,.58); border-color:rgba(255,246,232,.28);
-  box-shadow:0 14px 36px rgba(6,12,10,.24); --hm0:rgba(255,246,232,.11);
+  color:#eff0dc; background:rgba(13,20,18,.58); border-color:rgba(255,246,232,.28);
+  box-shadow:0 14px 36px rgba(6,12,10,.24); --hm0:#2b4233;
  }
  .personal :is(a,button,summary):focus-visible { outline-color:#ebb07c; }
 }
