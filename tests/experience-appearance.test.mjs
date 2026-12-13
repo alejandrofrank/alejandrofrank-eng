@@ -104,7 +104,8 @@ test('all appearances stay banner-free and retain a Home return and appearance p
         assert.equal(win.document.querySelector('.human-hero h1').textContent, 'Alejandro Frank');
         assert.equal(win.document.querySelector('.human-role').textContent, 'AI & Data Engineer');
         assert.equal(win.document.querySelector('.human-location').textContent, 'Based in Madrid');
-        assert.deepEqual([...win.document.querySelectorAll('.explore > details > summary,.explore > .explore-link')].map(node => node.textContent.trim()), ['About me', 'Projects', 'Experience', 'Say hello']);
+        assert.deepEqual([...win.document.querySelectorAll('.explore > details > summary,.explore > .explore-link')].map(node => node.textContent.trim()), ['About me', 'Projects', 'Experience']);
+        assert.ok(win.document.querySelector('#about #contact a[href^="mailto:"]'));
         assert.equal(win.document.querySelectorAll('.project-dropdown').length, 7);
         continue;
       }
@@ -185,7 +186,8 @@ test('appearance changes keep the selected experience role, including after hist
     assert.equal(next.location.pathname, '/resume'); assert.equal(next.location.hash, selectedRole);
     assertAppearance(next, 'tech');
     assert.ok(next.document.querySelector(selectedRole + ' .role-summary').textContent);
-    assert.equal(next.document.querySelectorAll('.experience-entry').length, 11);
+    assert.equal(next.document.querySelectorAll('.experience-entry').length, 8);
+    assert.equal(next.document.querySelectorAll('.freelance-list-item').length, 4);
   }
 });
 
@@ -272,18 +274,25 @@ for (const view of ['tech', 'arcade']) {
     assert.equal(timeline.document.querySelector('#tlpModal').getAttribute('aria-hidden'), 'true');
     assert.equal(timeline.document.activeElement, firstRole);
     const entries = [...list.document.querySelectorAll('.experience-entry')];
-    assert.equal(entries.length, 11);
-    assert.equal(entries[0].id, 'permira');
+    assert.equal(entries.length, 8);
+    assert.equal(entries[0].id, 'cortexlabs');
     for (const entry of entries) {
       assert.equal(entry.hidden, false);
       assert.ok(entry.querySelector('.role-dates').textContent);
       assert.ok(entry.querySelector('.role-summary').textContent);
     }
+    const freelanceItems = [...list.document.querySelectorAll('.freelance-list-item')];
+    assert.equal(freelanceItems.length, 4);
+    for (const item of freelanceItems) assert.equal(item.querySelector('.role-dates'), null);
     const linked = await browser.open(entries[0].querySelector('a').getAttribute('href'));
     assertAppearance(linked, view);
     for (const script of linked.document.querySelectorAll('script:not([src]):not([type=module])')) linked.eval(script.textContent);
     assert.equal(linked.document.querySelector('#tlpModal').open, true);
-    assert.match(linked.document.querySelector('#tlpMeta').textContent, /Permira/);
+    assert.match(linked.document.querySelector('#tlpMeta').textContent, /CortexLabs/);
+    const freelanceBtn = timeline.document.querySelector('[data-freelance-id="airbus"]');
+    freelanceBtn.click();
+    assert.equal(timeline.document.querySelector('#tlpModal').open, true);
+    assert.equal(timeline.document.querySelector('#tlpMeta').textContent, 'Airbus · Freelance client · via CortexLabs');
   });
 }
 

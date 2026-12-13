@@ -15,12 +15,13 @@ scene = Scene(
     role="Data / AI Engineer",
     period="Oct 2025 – Jul 2026",
     category="contract",
+    via="CortexLabs",
     summary=(
         "Built an LLM analytics agent on Snowflake that lets non-technical "
         "stakeholders self-serve financial metrics in plain English, querying "
         "real production tables. Collapsed a 6-role, multi-week request pipeline "
         "into one real-time query, grounded in the finance team's real source "
-        "files for full auditability. It disclosed the full lineage of the files and where it came from"
+        "files for full auditability. It disclosed the full lineage of the files and where it came from."
     ),
     nodes=[
         Node("user", "Stakeholder", "source", 0.07, 0.5, "plain-English question"),

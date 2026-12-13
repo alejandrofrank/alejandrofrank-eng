@@ -92,8 +92,8 @@ window.SceneEngine = (function () {
       'L' + (r - c) + ' ' + b + 'H' + (l + c) + 'L' + l + ' ' + (b - c) + 'V' + (t + c) + 'Z';
   }
 
-  // "May 2019 – Mar 2021" -> [2019.33, 2021.16]. Shared by the resume rail and
-  // the timeline axis so they can't drift apart.
+  // "May 2019 – Mar 2021" -> [2019.33, 2021.16]. Supports "Present" / "Today".
+  // Shared by the resume rail and the timeline axis so they can't drift apart.
   function period(str) {
     var mon = { jan:0, feb:1, mar:2, apr:3, may:4, jun:5, jul:6, aug:7, sep:8, oct:9, nov:10, dec:11 };
     var re = /([A-Za-z]{3})?[a-z]*\\s*(\\d{4})/g;
@@ -102,6 +102,10 @@ window.SceneEngine = (function () {
       if (!m[2]) continue;
       var mm = m[1] ? (mon[m[1].toLowerCase()] || 0) : 0;
       pts.push(parseInt(m[2], 10) + mm / 12);
+    }
+    if (/\\b(?:present|today|now)\\b/i.test(str)) {
+      var now = new Date();
+      pts.push(now.getFullYear() + (now.getMonth() + now.getDate() / 31) / 12);
     }
     return pts.length ? [pts[0], pts[pts.length - 1]] : null;
   }

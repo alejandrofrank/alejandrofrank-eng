@@ -66,6 +66,9 @@ class Scene:
     flows: List[Flow]
     beats: List[Beat]
     category: Category = "project"
+    freelance: bool = False
+    umbrella: bool = False
+    via: str = ""
 
     def validate(self) -> "Scene":
         """Fail loudly if any flow/beat points at a node/flow that doesn't exist."""
@@ -105,6 +108,9 @@ class Scene:
             "role": self.role,
             "period": self.period,
             "category": self.category,
+            "freelance": self.freelance,
+            "umbrella": self.umbrella,
+            "via": self.via,
             "summary": self.summary,
             "nodes": [asdict(n) for n in self.nodes],
             "flows": [asdict(f) for f in self.flows],

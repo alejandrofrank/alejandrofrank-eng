@@ -113,6 +113,8 @@ export const playStyles = `
 .concept-preview p { color:var(--muted); font-size:13px; max-width:52ch; }
 .concept-preview .action { align-self:flex-start; margin-top:18px; border-color:var(--station); }
 .arcade-colophon { display:flex; justify-content:space-between; gap:16px; font:10px/1.8 var(--mono); color:#aaa4b7; margin-top:20px; }
+.arcade-colophon a { text-decoration:none; }
+.arcade-colophon a:hover { color:var(--fg); text-decoration:underline; }
 .match-demo,.image-demo,.concept-preview { min-width:0; padding:24px; }
 .match-demo button,.image-demo button { background:#282534; color:var(--fg); cursor:pointer; }
 .match-presets { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }

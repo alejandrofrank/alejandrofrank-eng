@@ -17,6 +17,7 @@ scene = Scene(
     role="Data Engineer",
     period="Mar 2025 – Oct 2025",
     category="contract",
+    via="CortexLabs",
     summary=(
         "During Adevinta's split into independent companies, led technical "
         "delivery for the housing vertical (Fotocasa / Realia). Built an "

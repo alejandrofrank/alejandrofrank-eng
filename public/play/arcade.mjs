@@ -40,7 +40,12 @@ export function initArcade() {
     const previousX = Number(player.dataset.x ?? x);
     player.dataset.facing = x < previousX ? 'left' : 'right';
     player.dataset.x = String(x);
+    if (!animate) player.style.transition = 'none';
     player.style.transform = `translateX(${x}px)`;
+    if (!animate) {
+      player.getBoundingClientRect();
+      player.style.transition = '';
+    }
     clearTimeout(walkTimer);
     player.classList.toggle('is-walking', animate && x !== previousX);
     walkTimer = setTimeout(() => player.classList.remove('is-walking'), 600);

@@ -19,7 +19,7 @@ export function cabinetArt(slug: string, number: string): string {
     <path d="M23 16h96l-5 112 15 20-10 87H23l-9-87 15-20z" fill="#262536" stroke="#080a11" stroke-width="3"/>
     <path d="M23 16h96v30H23z" fill="currentColor"/>
     <path d="M28 22h86v19H28z" fill="#10141d"/>
-    <text x="71" y="34" text-anchor="middle" fill="currentColor" font-size="7.1" font-weight="700" font-family="monospace">${art.short}</text>
+    <text x="71" y="34.5" text-anchor="middle" fill="#fff8ec" font-size="7.4" font-weight="700" font-family="monospace">${art.short}</text>
     <g class="cabinet-display">
     <path class="screen-bezel" d="M28 48h86l-4 83H32z" fill="#0b0f16" stroke="#535364"/>
     <path class="screen-wash" d="M33 54h75l-3 71H36z" fill="currentColor" opacity=".07"/>

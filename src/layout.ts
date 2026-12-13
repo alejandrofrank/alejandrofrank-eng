@@ -134,6 +134,10 @@ ${FONTS_LINK}
           <p class="about-copy">${SITE.subtitle}</p>
           <div class="outcomes">${outcomes.map(o => '<div class="outcome on-cream"><b>' + o.value + '</b><span class="lab">' + o.label + '</span></div>').join('')}</div>
           <a class="text-link" href="/timeline">Explore my experience →</a>
+          <div class="about-contact" id="contact">
+            <h3>Say hello</h3>
+            <div class="contact-links">${LINKS.filter(l=>!l.href.startsWith('/')).map(navLink).join('')}</div>
+          </div>
         </section>
       </details>
       <details class="reveal" name="explore" id="projects">
@@ -144,10 +148,6 @@ ${FONTS_LINK}
         </section>
       </details>
       <a class="explore-link" href="/timeline">Experience</a>
-      <details class="reveal" name="explore" id="contact">
-        <summary>Say hello</summary>
-        <section class="reveal-body"><h2>Let’s talk.</h2><div class="contact-links">${LINKS.filter(l=>!l.href.startsWith('/')).map(navLink).join('')}</div></section>
-      </details>
       ${calendar}
     </div>
     </main>

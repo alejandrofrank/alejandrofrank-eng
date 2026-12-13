@@ -4,76 +4,95 @@
     "title": "Pompeii",
     "role": "Data Engineer / Data Analyst",
     "period": "May 2019 – Mar 2021",
-    "category": "job"
+    "category": "job",
+    "freelance": false
   },
   {
     "id": "making_science",
     "title": "Making Science",
     "role": "Data Engineer",
     "period": "Mar 2021 – Jul 2021",
-    "category": "job"
+    "category": "job",
+    "freelance": false
   },
   {
     "id": "accenture",
     "title": "Accenture",
     "role": "Data Engineer",
     "period": "Jul 2021 – May 2022",
-    "category": "job"
+    "category": "job",
+    "freelance": false
   },
   {
     "id": "unipol",
     "title": "Unipol",
     "role": "Data Engineer",
     "period": "Jun 2022 – May 2023",
-    "category": "contract"
+    "category": "contract",
+    "freelance": false
   },
   {
-    "id": "loewe",
-    "title": "Loewe",
-    "role": "Data Engineer",
-    "period": "Jun 2023 – Nov 2023",
-    "category": "project"
-  },
-  {
-    "id": "novartis",
-    "title": "Novartis",
-    "role": "AI Engineer",
-    "period": "Jun 2023 – Oct 2023",
-    "category": "project"
-  },
-  {
-    "id": "airbus",
-    "title": "Airbus",
-    "role": "Data Engineer",
-    "period": "Nov 2023 – Jan 2024",
-    "category": "contract"
+    "id": "cortexlabs",
+    "title": "CortexLabs",
+    "role": "Founder & Principal Engineer",
+    "period": "Jun 2023 – Present",
+    "category": "project",
+    "freelance": false
   },
   {
     "id": "sanofi",
     "title": "Sanofi",
     "role": "Data Engineer",
     "period": "Jan 2024 – Jan 2025",
-    "category": "contract"
-  },
-  {
-    "id": "xing",
-    "title": "Xing",
-    "role": "Data Engineer",
-    "period": "Jan 2025 – Mar 2025",
-    "category": "project"
+    "category": "contract",
+    "freelance": false
   },
   {
     "id": "adevinta",
     "title": "Adevinta",
     "role": "Data Engineer",
     "period": "Mar 2025 – Oct 2025",
-    "category": "contract"
+    "category": "contract",
+    "freelance": false
   },
   {
     "id": "permira",
     "title": "Permira",
     "role": "Data / AI Engineer",
     "period": "Oct 2025 – Jul 2026",
-    "category": "contract"
+    "category": "contract",
+    "freelance": false
+  },
+  {
+    "id": "airbus",
+    "title": "Airbus",
+    "role": "Data Engineer",
+    "period": "",
+    "category": "contract",
+    "freelance": true
+  },
+  {
+    "id": "loewe",
+    "title": "Loewe",
+    "role": "Data Engineer",
+    "period": "",
+    "category": "project",
+    "freelance": true
+  },
+  {
+    "id": "novartis",
+    "title": "Novartis",
+    "role": "AI Engineer",
+    "period": "",
+    "category": "project",
+    "freelance": true
+  },
+  {
+    "id": "xing",
+    "title": "Xing",
+    "role": "Data Engineer",
+    "period": "",
+    "category": "project",
+    "freelance": true
   }
 ]

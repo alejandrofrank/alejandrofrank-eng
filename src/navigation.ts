@@ -15,8 +15,8 @@ export function portfolioNavigation(view: PortfolioView, section: 'home' | 'proj
 export const navigationStyles = `
 html { scroll-padding-top:16px; }
 .page-controls { position:relative; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px; padding:22px 0; }
-.home-link { display:inline-flex; align-items:center; min-height:44px; color:var(--fg); font:500 14px var(--sans); text-decoration:underline; text-underline-offset:4px; }
-.home-link:hover { color:var(--accent); }
+.home-link { display:inline-flex; align-items:center; min-height:42px; color:var(--fg); font:500 14px var(--sans); text-decoration:none; opacity:.86; transition:color .18s,opacity .18s; }
+.home-link:hover { color:var(--accent); opacity:1; text-decoration:underline; text-underline-offset:4px; }
 .home-identity { color:var(--muted); font:500 14px var(--sans); }
 .home-link:focus-visible { outline:2px solid var(--fg); outline-offset:4px; }
 .page-controls .view-controls { flex-basis:auto; margin:0; width:auto; max-width:100%; }

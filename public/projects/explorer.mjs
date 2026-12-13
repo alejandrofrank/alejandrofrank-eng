@@ -30,7 +30,8 @@ if (explorer) {
   };
   function select(index, updateHash = true) {
     if (index < 0 || index >= choices.length || selected === index) return;
-    const direction = selected < 0 || index > selected ? 1 : -1;
+    const isInitial = selected < 0;
+    const direction = isInitial || index > selected ? 1 : -1;
     cancelMotion();
     resetTilt();
     selected = index;
@@ -44,8 +45,8 @@ if (explorer) {
     if (updateHash) history.replaceState(null, '', '#' + choice.value);
     const rail = explorer.querySelector('.project-choices');
     const tile = choice.closest('.project-choice');
-    if (rail.scrollWidth > rail.clientWidth) rail.scrollTo({left:tile.offsetLeft - rail.offsetLeft - 3, behavior:motion.matches ? 'auto' : 'smooth'});
-    if (motion.matches || listMode) return;
+    if (rail.scrollWidth > rail.clientWidth) rail.scrollTo({left:tile.offsetLeft - rail.offsetLeft - 3, behavior:motion.matches || isInitial ? 'auto' : 'smooth'});
+    if (motion.matches || listMode || isInitial) return;
     animate(panel, [{ opacity:0, transform:`translateX(${direction * 28}px) rotateY(${direction * -3}deg) scale(.985)` }, { opacity:1, transform:'none' }], {duration:520});
     panel.querySelectorAll('.reveal-part').forEach((part, i) => animate(part, [{opacity:0,transform:'translateY(13px)'},{opacity:1,transform:'none'}], {delay:i * 35,duration:420}));
     panel.querySelectorAll('.sketch-node').forEach((node, i) => animate(node, [{opacity:0,transform:'scale(.82) translateY(8px)'},{opacity:1,transform:'none'}], {delay:90 + i * 55,duration:560}));

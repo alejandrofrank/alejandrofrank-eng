@@ -68,13 +68,16 @@ p+p { margin-top:14px; }
 .hm-col { display:flex; flex-direction:column; gap:3px; flex:1; min-width:0; }
 .hm-d { width:100%; aspect-ratio:1; border-radius:2px; }
 .calendar-unavailable { font-size:12px; }
-.breadcrumb { font-size:13px; margin-top:28px; color:var(--muted); }
+.breadcrumb { font-size:13px; margin-top:24px; color:var(--muted); }
+.breadcrumb a { text-decoration:none; color:var(--muted); }
+.breadcrumb a:hover { color:var(--fg); text-decoration:underline; }
 .case-head { padding:26px 0 30px; border-bottom:1px solid var(--line); }
-.case-head h1 { margin:12px 0; }
+.case-head h1 { margin:10px 0 12px; font-size:clamp(30px,3.6vw,40px); letter-spacing:-.03em; }
 .case-head .entry-meta { margin:16px 0; }
 .case-category { color:var(--muted); font-size:13px; }
 .case-jumps { display:flex; flex-wrap:wrap; gap:4px 22px; margin-top:18px; }
-.case-jumps a { display:inline-flex; align-items:center; min-height:44px; font-size:14px; color:var(--muted); }
+.case-jumps a { display:inline-flex; align-items:center; min-height:40px; font-size:14px; color:var(--muted); text-decoration:none; }
+.case-jumps a:hover { color:var(--accent); text-decoration:underline; }
 .case-head .question { font-size:21px; margin:0 0 12px; }
 .case-head .summary { max-width:68ch; color:var(--muted); }
 .actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; }
@@ -89,7 +92,7 @@ p+p { margin-top:14px; }
 .case-copy p,.case-copy li { color:var(--muted); }
 .case-copy ul { padding-left:20px; margin:0; }
 .case-copy li+li { margin-top:12px; }
-.case-aside { align-self:start; border:1px solid var(--line); padding:22px; background:var(--surface); border-radius:8px; }
+.case-aside { align-self:start; position:sticky; top:24px; border:1px solid var(--line); padding:22px; background:var(--surface); border-radius:10px; }
 .case-aside h2 { font-size:14px; margin-bottom:12px; }
 .case-aside p { font-size:13px; color:var(--muted); }
 .flow { list-style:none; margin:0 0 24px; padding:0; }
@@ -124,7 +127,7 @@ p+p { margin-top:14px; }
   .reading-guide h2 { margin-bottom:8px; }
   .about-strip { grid-template-columns:1fr; gap:12px; }
   .case-grid { grid-template-columns:1fr; gap:24px; }
-  .case-aside { grid-row:1; }
+  .case-aside { position:static; grid-row:1; }
   .flow { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px; }
   .flow li { padding:0; }
   .flow li+li::before { display:inline; content:'→'; margin-right:12px; }

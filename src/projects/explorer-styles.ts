@@ -5,7 +5,8 @@ export const explorerStyles = `
 .explorer-intro h1 { font-size:30px; }
 .explorer-toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:0 0 16px; color:var(--muted); font:11px/1.6 var(--mono); }
 .explorer-toolbar>span>span { padding:0 9px; color:var(--line); }
-.explorer-toolbar button { font:12px var(--sans); background:none; color:var(--fg); cursor:pointer; border:1px solid var(--line); border-radius:6px; padding:9px 13px; min-height:38px; }
+.explorer-toolbar button { font:500 12px var(--sans); background:var(--surface); color:var(--fg); cursor:pointer; border:1px solid var(--line); border-radius:8px; padding:9px 14px; min-height:40px; transition:border-color .18s,background-color .18s,color .18s; }
+.explorer-toolbar button:hover { border-color:var(--accent); color:var(--accent); }
 .explorer-toolbar button span { margin-left:12px; }
 .project-explorer { display:grid; grid-template-columns:265px minmax(0,1fr); gap:20px; align-items:start; margin-bottom:38px; }
 .project-rail { border:0; padding:0; margin:0; min-width:0; }
@@ -30,8 +31,8 @@ export const explorerStyles = `
 .stage-chrome>span { display:flex; gap:9px; align-items:center; }
 .stage-chrome i { display:block; width:6px; height:6px; border-radius:50%; background:#abedac; }
 .stage-chrome>div { display:flex; gap:6px; }
-.stage-chrome button { width:35px; height:32px; border:1px solid var(--line); background:transparent; color:var(--fg); font:18px var(--mono); cursor:pointer; border-radius:4px; transition:background .2s,transform .15s; }
-.stage-chrome button:hover { background:var(--surface); }
+.stage-chrome button { display:inline-flex; align-items:center; justify-content:center; width:40px; height:36px; border:1px solid var(--line); background:transparent; color:var(--fg); font:16px/1 var(--mono); cursor:pointer; border-radius:6px; transition:background .18s,border-color .18s,transform .15s; }
+.stage-chrome button:hover { background:var(--surface); border-color:var(--accent); }
 .stage-chrome button:active { transform:scale(.9); }
 .project-preview { padding:24px 26px 26px; transform-origin:50% 30%; }
 .preview-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; font:10px/1.6 var(--mono); color:var(--muted); }

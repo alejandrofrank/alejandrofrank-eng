@@ -260,7 +260,7 @@ test('menu focus, tab hiding and resizing freeze gameplay without trapping navig
   for (const event of ['blur', 'resize', 'pagehide']) { f.get('start').click(); f.win.dispatchEvent(new f.win.Event(event)); assert.equal(f.controller.snapshot().status, 'paused'); }
   f.get('start').click(); Object.defineProperty(f.win.document, 'hidden', { configurable: true, value: true });
   f.win.document.dispatchEvent(new f.win.Event('visibilitychange')); assert.equal(f.controller.snapshot().status, 'paused');
-  const deep = await fixture({ hash: '#contact' }); assert.equal(deep.win.document.querySelector('#contact').open, true);
+  const deep = await fixture({ hash: '#contact' }); assert.equal(deep.win.document.querySelector('#about').open, true);
 });
 
 test('keyboard practice and blocked storage remain playable, with scores separate from the old range', async () => {

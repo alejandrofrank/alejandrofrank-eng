@@ -10,8 +10,10 @@ scene = Scene(
     id="novartis",
     title="Novartis",
     role="AI Engineer",
-    period="Jun 2023 – Oct 2023",
+    period="",
     category="project",
+    freelance=True,
+    via="CortexLabs",
     summary=(
         "Made Novartis's internal GPT tool actually useful: built an efficient "
         "embedding pipeline and vector database so it could retrieve and answer "

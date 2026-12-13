@@ -4,6 +4,9 @@
   "role": "Data Engineer / Data Analyst",
   "period": "May 2019 – Mar 2021",
   "category": "job",
+  "freelance": false,
+  "umbrella": false,
+  "via": "",
   "summary": "Joined to build the data function from zero. Turned a sprawl of operational and marketing systems into one clean warehouse every business team could self-serve, then layered activation and data science on top of the same model.",
   "nodes": [
     {

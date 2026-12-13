@@ -12,8 +12,10 @@ scene = Scene(
     id="xing",
     title="Xing",
     role="Data Engineer",
-    period="Jan 2025 – Mar 2025",
+    period="",
     category="project",
+    freelance=True,
+    via="CortexLabs",
     summary=(
         "Migrated Xing's on-prem Hadoop / Hive pipelines to Snowflake — rebuilt "
         "the transformations in dbt and orchestrated the whole thing with Airflow "

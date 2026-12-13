@@ -10,8 +10,10 @@ scene = Scene(
     id="loewe",
     title="Loewe",
     role="Data Engineer",
-    period="Jun 2023 – Nov 2023",
+    period="",
     category="project",
+    freelance=True,
+    via="CortexLabs",
     summary=(
         "Set up Loewe's data pipelines in Dataform and automated large-scale "
         "data transfers in Python — a clean, repeatable path from sources into "

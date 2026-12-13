@@ -200,7 +200,7 @@ export function initAimRange(root = document.querySelector('[data-aim-range]'), 
   on(doc, 'focusin', event => { if (!root.contains(event.target)) pause(); });
   function openSection() {
     if (win.location.hash === '#projects') { win.location.replace('/play'); return; }
-    const section = ['#about', '#contact'].includes(win.location.hash) ? doc.querySelector(win.location.hash) : null;
+    const section = ['#about', '#contact'].includes(win.location.hash) ? doc.querySelector(win.location.hash)?.closest('.lobby-panel') : null;
     if (section) { section.open = true; pause(); }
   }
   on(win, 'hashchange', openSection); openSection(); render();

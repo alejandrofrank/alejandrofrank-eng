@@ -1,0 +1,143 @@
+{
+  "id": "cortexlabs",
+  "title": "CortexLabs",
+  "role": "Founder & Principal Engineer",
+  "period": "Jun 2023 – Present",
+  "category": "project",
+  "freelance": false,
+  "umbrella": true,
+  "via": "",
+  "summary": "Founded my own data & AI consultancy and product studio. Delivered enterprise engagements across the EU (Sanofi, Adevinta, Permira, and focused freelance clients) under CortexLabs, and now building live AI and data products full time — including Bakiano, Vesti, multi-agent workflows, and MCP tooling.",
+  "nodes": [
+    {
+      "id": "problems",
+      "label": "Client & product problems",
+      "kind": "source",
+      "x": 0.07,
+      "y": 0.5,
+      "sublabel": "ambiguous · end-to-end",
+      "color": ""
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise delivery",
+      "kind": "core",
+      "x": 0.37,
+      "y": 0.27,
+      "sublabel": "Sanofi · Adevinta · Permira",
+      "color": ""
+    },
+    {
+      "id": "studio",
+      "label": "Products & agents",
+      "kind": "science",
+      "x": 0.37,
+      "y": 0.73,
+      "sublabel": "Bakiano · Vesti · MCP",
+      "color": ""
+    },
+    {
+      "id": "systems",
+      "label": "Data & AI spine",
+      "kind": "core",
+      "x": 0.67,
+      "y": 0.5,
+      "sublabel": "pipelines · LLMs · evals",
+      "color": ""
+    },
+    {
+      "id": "production",
+      "label": "Live in production",
+      "kind": "sink",
+      "x": 0.93,
+      "y": 0.5,
+      "sublabel": "teams & end users",
+      "color": ""
+    }
+  ],
+  "flows": [
+    {
+      "id": "f_ent",
+      "src": "problems",
+      "dst": "enterprise",
+      "label": "",
+      "glow": false,
+      "color": ""
+    },
+    {
+      "id": "f_stu",
+      "src": "problems",
+      "dst": "studio",
+      "label": "",
+      "glow": false,
+      "color": ""
+    },
+    {
+      "id": "f_ent_sys",
+      "src": "enterprise",
+      "dst": "systems",
+      "label": "",
+      "glow": true,
+      "color": ""
+    },
+    {
+      "id": "f_stu_sys",
+      "src": "studio",
+      "dst": "systems",
+      "label": "",
+      "glow": true,
+      "color": ""
+    },
+    {
+      "id": "f_prod",
+      "src": "systems",
+      "dst": "production",
+      "label": "",
+      "glow": true,
+      "color": ""
+    }
+  ],
+  "beats": [
+    {
+      "title": "One independent studio since 2023",
+      "caption": "Started CortexLabs in mid-2023 to own data and AI engineering end to end — from discovery and architecture to production.",
+      "nodes": [
+        "problems"
+      ],
+      "flows": []
+    },
+    {
+      "title": "Enterprise client delivery",
+      "caption": "Delivered major migrations, data platforms, and production LLM agents for Sanofi, Adevinta, Permira, and focused client teams.",
+      "nodes": [
+        "enterprise"
+      ],
+      "flows": [
+        "f_ent"
+      ]
+    },
+    {
+      "title": "Own products & agentic tooling",
+      "caption": "Built independent products on the same engineering spine — Bakiano's daily market-intelligence platform, Vesti, multi-agent workflows, and open-source MCP tooling.",
+      "nodes": [
+        "studio"
+      ],
+      "flows": [
+        "f_stu"
+      ]
+    },
+    {
+      "title": "Full-time builder mode",
+      "caption": "After wrapping Permira in July 2026, focusing full time on shipping live CortexLabs products and dependable AI systems.",
+      "nodes": [
+        "systems",
+        "production"
+      ],
+      "flows": [
+        "f_ent_sys",
+        "f_stu_sys",
+        "f_prod"
+      ]
+    }
+  ]
+}
