@@ -186,7 +186,7 @@ test('appearance changes keep the selected experience role, including after hist
     assert.equal(next.location.pathname, '/resume'); assert.equal(next.location.hash, selectedRole);
     assertAppearance(next, 'tech');
     assert.ok(next.document.querySelector(selectedRole + ' .role-summary').textContent);
-    assert.equal(next.document.querySelectorAll('.experience-entry').length, 8);
+    assert.equal(next.document.querySelectorAll('.experience-entry').length, 7);
     assert.equal(next.document.querySelectorAll('.freelance-list-item').length, 4);
   }
 });
@@ -274,7 +274,7 @@ for (const view of ['tech', 'arcade']) {
     assert.equal(timeline.document.querySelector('#tlpModal').getAttribute('aria-hidden'), 'true');
     assert.equal(timeline.document.activeElement, firstRole);
     const entries = [...list.document.querySelectorAll('.experience-entry')];
-    assert.equal(entries.length, 8);
+    assert.equal(entries.length, 7);
     assert.equal(entries[0].id, 'cortexlabs');
     for (const entry of entries) {
       assert.equal(entry.hidden, false);

@@ -6,13 +6,12 @@ import accenture from "./accenture.json";
 import unipol from "./unipol.json";
 import cortexlabs from "./cortexlabs.json";
 import sanofi from "./sanofi.json";
-import adevinta from "./adevinta.json";
 import permira from "./permira.json";
 import airbus from "./airbus.json";
 import loewe from "./loewe.json";
 import novartis from "./novartis.json";
 import xing from "./xing.json";
 
-export const SCENES = [pompeii, making_science, accenture, unipol, cortexlabs, sanofi, adevinta, permira];
-export const RECENT_SCENES = [cortexlabs, permira, adevinta, sanofi, unipol, accenture, making_science, pompeii];
+export const SCENES = [pompeii, making_science, accenture, unipol, cortexlabs, sanofi, permira];
+export const RECENT_SCENES = [cortexlabs, permira, sanofi, unipol, accenture, making_science, pompeii];
 export const FREELANCE_SCENES = [airbus, loewe, novartis, xing];

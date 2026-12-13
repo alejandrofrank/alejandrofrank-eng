@@ -1,20 +1,47 @@
 {
   "id": "permira",
-  "title": "Permira",
+  "title": "Permira / Adevinta",
   "role": "Data / AI Engineer",
-  "period": "Oct 2025 – Jul 2026",
+  "period": "Mar 2025 – Jul 2026",
   "category": "contract",
   "freelance": false,
   "umbrella": false,
   "via": "CortexLabs",
-  "summary": "Built an LLM analytics agent on Snowflake that lets non-technical stakeholders self-serve financial metrics in plain English, querying real production tables. Collapsed a 6-role, multi-week request pipeline into one real-time query, grounded in the finance team's real source files for full auditability. It disclosed the full lineage of the files and where it came from.",
+  "summary": "Sixteen-month engagement across Permira and its portfolio company Adevinta. Started by leading technical delivery for Adevinta's housing vertical split (Fotocasa / Realia), building an automated migration algorithm from Adobe Analytics to GA4 with zero metric loss. Expanded into Permira's Snowflake platform, shipping a production LLM analytics agent that collapsed a 6-role, multi-week request pipeline into a real-time query grounded in the finance team's source files with full lineage.",
   "nodes": [
+    {
+      "id": "adobe",
+      "label": "Adobe Analytics",
+      "kind": "source",
+      "x": 0.08,
+      "y": 0.25,
+      "sublabel": "Adevinta · legacy reports",
+      "color": "#9a8f80"
+    },
+    {
+      "id": "algo",
+      "label": "Migration algorithm",
+      "kind": "core",
+      "x": 0.45,
+      "y": 0.25,
+      "sublabel": "bespoke logic mapped",
+      "color": ""
+    },
+    {
+      "id": "ga4",
+      "label": "GA4",
+      "kind": "sink",
+      "x": 0.88,
+      "y": 0.25,
+      "sublabel": "every report · zero loss",
+      "color": ""
+    },
     {
       "id": "user",
       "label": "Stakeholder",
       "kind": "source",
-      "x": 0.07,
-      "y": 0.5,
+      "x": 0.08,
+      "y": 0.75,
       "sublabel": "plain-English question",
       "color": ""
     },
@@ -22,17 +49,17 @@
       "id": "agent",
       "label": "LLM agent",
       "kind": "science",
-      "x": 0.37,
-      "y": 0.5,
-      "sublabel": "natural language → query",
+      "x": 0.36,
+      "y": 0.75,
+      "sublabel": "natural language → SQL",
       "color": ""
     },
     {
       "id": "snowflake",
       "label": "Snowflake",
       "kind": "core",
-      "x": 0.66,
-      "y": 0.5,
+      "x": 0.64,
+      "y": 0.75,
       "sublabel": "real production tables",
       "color": ""
     },
@@ -40,13 +67,29 @@
       "id": "answer",
       "label": "Answer + sources",
       "kind": "sink",
-      "x": 0.93,
-      "y": 0.5,
-      "sublabel": "grounded · auditable",
+      "x": 0.92,
+      "y": 0.75,
+      "sublabel": "grounded · full lineage",
       "color": ""
     }
   ],
   "flows": [
+    {
+      "id": "f_adobe",
+      "src": "adobe",
+      "dst": "algo",
+      "label": "",
+      "glow": true,
+      "color": ""
+    },
+    {
+      "id": "f_ga4",
+      "src": "algo",
+      "dst": "ga4",
+      "label": "",
+      "glow": true,
+      "color": ""
+    },
     {
       "id": "f_ask",
       "src": "user",
@@ -74,16 +117,36 @@
   ],
   "beats": [
     {
-      "title": "Six roles, weeks of waiting",
-      "caption": "A single financial metric used to run a 6-role, multi-week pipeline: analyst → scrum → engineering → product → QA → production.",
+      "title": "Adevinta split: Adobe to GA4",
+      "caption": "During Adevinta's split into independent companies, led technical delivery for the housing vertical (Fotocasa / Realia) to migrate every Adobe Analytics report into GA4.",
+      "nodes": [
+        "adobe"
+      ],
+      "flows": []
+    },
+    {
+      "title": "Automated migration, zero metric loss",
+      "caption": "Paired with report owners to pin down essential metrics and built an algorithm that migrated every report — bespoke logic included — end to end with zero data loss.",
+      "nodes": [
+        "algo",
+        "ga4"
+      ],
+      "flows": [
+        "f_adobe",
+        "f_ga4"
+      ]
+    },
+    {
+      "title": "Expanding to Permira: six roles, weeks of waiting",
+      "caption": "Moved up to owning PE firm Permira, where a single financial metric used to run a 6-role, multi-week pipeline: analyst → scrum → engineering → product → QA → production.",
       "nodes": [
         "user"
       ],
       "flows": []
     },
     {
-      "title": "Just ask",
-      "caption": "I built an LLM agent that takes the question in plain English — e.g. 'what was Adevinta's EBITDA in 2025?' — no SQL, no ticket.",
+      "title": "Just ask in plain English",
+      "caption": "Built an LLM agent that takes natural-language questions — e.g. 'what was Adevinta's EBITDA in 2025?' — with no SQL and no ticket.",
       "nodes": [
         "agent"
       ],
@@ -92,8 +155,8 @@
       ]
     },
     {
-      "title": "Query the real tables",
-      "caption": "The agent queries real production tables in Snowflake, live — not a sample, not a cache.",
+      "title": "Query real production tables",
+      "caption": "The agent queries live production tables in Snowflake — not a sample, not a static cache.",
       "nodes": [
         "snowflake"
       ],
@@ -102,8 +165,8 @@
       ]
     },
     {
-      "title": "Grounded and auditable",
-      "caption": "A v2 grounds every answer in the finance team's real source files with source attribution — the difference between a demo and a production-trusted system. One query, real time.",
+      "title": "Grounded with full source lineage",
+      "caption": "Shipped v2 grounding every answer in the finance team's real source files with full lineage and attribution — turning a demo into a production-trusted system.",
       "nodes": [
         "answer"
       ],

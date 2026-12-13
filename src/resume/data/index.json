@@ -48,18 +48,10 @@
     "freelance": false
   },
   {
-    "id": "adevinta",
-    "title": "Adevinta",
-    "role": "Data Engineer",
-    "period": "Mar 2025 – Oct 2025",
-    "category": "contract",
-    "freelance": false
-  },
-  {
     "id": "permira",
-    "title": "Permira",
+    "title": "Permira / Adevinta",
     "role": "Data / AI Engineer",
-    "period": "Oct 2025 – Jul 2026",
+    "period": "Mar 2025 – Jul 2026",
     "category": "contract",
     "freelance": false
   },
