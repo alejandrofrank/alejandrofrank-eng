@@ -94,7 +94,7 @@ function initGarments(root) {
       }));
     }
     find('[data-garment-finish]').hidden = !state.finished;
-    if (state.finished) find('[data-garment-summary]').textContent = `${state.score} / ${state.total} racks cleared. A card can look close and still fail one required attribute. This puzzle uses explicit tags; it does not run Vesti's image segmentation or retrieval.`;
+    if (state.finished) find('[data-garment-summary]').textContent = `${state.score} / ${state.total} racks cleared. A card can look close and still fail one required attribute. This puzzle uses explicit tags; it does not run image segmentation or retrieval.`;
   }
 
   checkButton.addEventListener('click', () => {

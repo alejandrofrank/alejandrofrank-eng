@@ -137,20 +137,21 @@ export const PROJECTS: Project[] = [
     repo: 'art_exploring', port: 4314,
   },
   {
-    slug: 'vesti', title: 'Vesti', category: 'In development', status: 'In development',
-    question: 'Can you replace one piece without losing the outfit?',
-    summary: 'An outfit-search project exploring garment segmentation, visual similarity and alternative pieces.',
-    problem: 'An outfit reference gives useful context, but a person may only want to replace one garment. Comparing whole images can lose that intent.',
+    slug: 'prover', title: 'Prover', category: 'Product', status: 'Live product',
+    question: 'How do hiring teams see how candidates actually build with AI?',
+    summary: 'An AI-era technical hiring platform that shows hiring teams how candidates actually build with their AI setup on realistic take-home work.',
+    problem: 'Technical hiring often misses how a candidate actually builds with their AI setup on realistic take-home work.',
     approach: [
-      'The planned flow starts with a reference image and a selected piece.',
-      'Use SAM 3.1 for garment segmentation and Marqo FashionSigLIP for visual comparison.',
-      'Build the candidate-matching stage with Jev to connect the selected garment to available alternatives.',
+      'Give hiring teams a clear view of how candidates build with their AI setup.',
+      'Ground that view in realistic take-home work rather than abstract claims.',
     ],
-    evidence: 'The proposed pipeline is documented below. There is no public demo or measured result to present yet.',
-    boundary: 'Work in progress. The intended flow is a design direction, not a claim that the full experience is shipped.',
-    stack: ['SAM 3.1', 'FashionSigLIP', 'Jev'],
-    flow: ['Select piece', 'Segment', 'Compare', 'Find alternatives'],
-    links: [],
+    evidence: 'Explore the live product at tryprover.com.',
+    boundary: 'This page summarizes the product briefly. Product details live on tryprover.com.',
+    stack: ['Technical hiring', 'AI-assisted work'],
+    flow: ['Take-home work', 'AI setup', 'How they build'],
+    links: [
+      { label: 'Visit tryprover.com', href: 'https://tryprover.com' },
+    ],
   },
 ];
 

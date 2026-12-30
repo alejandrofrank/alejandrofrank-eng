@@ -26,7 +26,7 @@ export function renderIdentityGame(): string {
 
 export function renderGarmentGame(): string {
   return `<section id="garment-game" class="identity-mini" aria-labelledby="garment-title">
-  <div class="idg-heading"><div><span class="idg-kicker">Vesti · attribute puzzle</span><h3 id="garment-title">Complete the rack</h3></div><span class="idg-badge">3 racks / 2 tries each</span></div>
+  <div class="idg-heading"><div><span class="idg-kicker">Attribute puzzle</span><h3 id="garment-title">Complete the rack</h3></div><span class="idg-badge">3 racks / 2 tries each</span></div>
   <p class="idg-intro">Choose the third garment. For <strong>each</strong> feature — shape, color and pattern — the three cards must be <strong>all the same or all different</strong>. Two matching and one different fails.</p>
   <p data-js-note>Enable JavaScript to complete the rack.</p>
   <div data-garment-controls hidden>
@@ -41,7 +41,7 @@ export function renderGarmentGame(): string {
     <button type="button" class="idg-next" data-garment-next aria-describedby="garment-feedback" hidden>Next rack →</button>
     <div class="idg-garment-finish" data-garment-finish hidden><h4 tabindex="-1" data-garment-finish-title>Rail complete</h4><p data-garment-summary></p><button type="button" class="idg-next" data-garment-restart>Try the rail again</button></div>
   </div>
-  <p class="idg-footnote"><strong>Synthetic attribute puzzle — not segmentation or AI retrieval.</strong> It makes multiple constraints inspectable; Vesti's image pipeline remains in development. Feature-rule mechanic inspired by <a href="https://playmonster.com/product/set/" target="_blank" rel="noopener noreferrer">SET ↗</a>. Original garment drawings.</p>
+  <p class="idg-footnote"><strong>Synthetic attribute puzzle, not segmentation or AI retrieval.</strong> It makes multiple constraints inspectable. Feature-rule mechanic inspired by <a href="https://playmonster.com/product/set/" target="_blank" rel="noopener noreferrer">SET ↗</a>. Original garment drawings.</p>
   </section>`;
 }
 

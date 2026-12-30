@@ -35,9 +35,10 @@ export interface ShipEntry {
 export const SHIPLOG: ShipEntry[] = [
   {
     date: "2026",
-    title: "Vesti · with Jev & SAM 3.1",
-    status: "building",
-    blurb: "AI-powered outfit search: find looks, compare pieces, and match alternatives.",
+    title: "Prover",
+    status: "shipped",
+    blurb: "AI-era technical hiring platform that shows hiring teams how candidates actually build with their AI setup on realistic take-home work.",
+    href: "https://tryprover.com",
   },
   {
     date: "Jun 2026",
@@ -150,8 +151,8 @@ export interface LogEntry {
 export const CHANGELOG: LogEntry[] = [
   {
     date: "Sep 20, 2026",
-    title: "Particle waves and Vesti",
-    blurb: "A new personal homepage with blue-violet particle waves, soft gradients, and a lighter engineering-focused layout. Vesti, the outfit-search side project with Jev, now sits directly below Bakiano.",
+    title: "Particle waves homepage",
+    blurb: "A new personal homepage with blue-violet particle waves, soft gradients, and a lighter engineering-focused layout.",
   },
   {
     date: "Sep 8, 2026",
