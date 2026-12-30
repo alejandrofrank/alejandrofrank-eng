@@ -63,7 +63,7 @@ for (const view of ['original', 'tech', 'arcade']) {
   test(`${view}: a saved choice survives every page and every Experience entry without query parameters`, async () => {
     const browser = visitor();
     await browser.open(`/timeline?view=${view}`);
-    for (const path of ['/', '/tech', '/play', '/projects/bakiano', '/projects/vesti', '/timeline', '/resume']) {
+    for (const path of ['/', '/tech', '/play', '/projects/bakiano', '/projects/prover', '/timeline', '/resume']) {
       const win = await browser.open(path);
       assertAppearance(win, view);
       for (const link of win.document.querySelectorAll('a[href^="/timeline"]:not(.view-choice),a[href^="/resume"]:not(.view-choice)')) {
@@ -137,7 +137,7 @@ test('project return paths select the same project in each appearance, and game 
       const href = link.getAttribute('href');
       assert.match(href, /^\/play#concept-/);
     }
-    for (const slug of ['bakiano', 'gcp-ingestion-lab', 'catalog-match-lab', 'bigquery-query-guard', 'ascii-art', 'vesti', 'madrid-delivery-sim']) {
+    for (const slug of ['bakiano', 'gcp-ingestion-lab', 'catalog-match-lab', 'bigquery-query-guard', 'ascii-art', 'prover', 'madrid-delivery-sim']) {
       const page = await browser.open('/projects/' + slug);
       const returnLink = page.document.querySelector('.breadcrumb a').getAttribute('href');
       assert.equal(returnLink, view === 'original' ? '/#project-' + slug : view === 'tech' ? '/tech#' + slug : '/play#' + slug);

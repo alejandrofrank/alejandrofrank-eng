@@ -274,7 +274,7 @@ const TIMELINE_SCRIPT = `<script>
       var name = document.createElement('span');
       name.className = 'tlp-bar-name';
       if (item.alignRight) { name.style.left = 'auto'; name.style.right = '0'; }
-      var suffix = yrLabel(scenes[role.i].period) + (role.umbrella ? ' \\u00B7 Founder' : '');
+      var suffix = yrLabel(scenes[role.i].period);
       name.innerHTML = role.title + ' <small>' + suffix + '</small>';
       bar.appendChild(name);
       (function (sceneObj) { bar.addEventListener('click', function () { openScene(sceneObj); }); })(scenes[role.i]);
@@ -369,7 +369,7 @@ ${FONTS_LINK}
       <div class="tlp-legend">
         <span class="lg job"><i></i> Regular job</span>
         <span class="lg contract"><i></i> Contractor</span>
-        <span class="lg project"><i></i> Founder</span>
+        <span class="lg project"><i></i> Studio</span>
       </div>
     </div>
     ${view === 'arcade' ? '<div class="timeline-stage" data-timeline-stage>' : ''}

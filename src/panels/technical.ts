@@ -17,9 +17,3 @@ export const bakianoTechnical = () => technicalDetails([
   { title: 'Serving & analyst', tools: 'Next.js · Cloud Run · Gemini on Vertex AI', body: 'The product combines warehouse views and catalog enrichment for chat, dashboards, and a scoped data API. The AI analyst uses a defined set of tools rather than unrestricted SQL. Metered, byte-capped queries and a shared result cache control warehouse usage; run-health monitoring closes the operational loop.' },
 ]);
 
-export const vestiTechnical = () => technicalDetails([
-  { title: 'Outfit input', tools: 'Reference image · piece selection', body: 'The planned experience starts with an outfit image. A person chooses the piece they want to replace while keeping the rest of the outfit as context.' },
-  { title: 'Garment segmentation', tools: 'SAM 3.1', body: 'The first model stage separates the clothing items in the image. Isolating a garment gives the comparison stage a focused reference instead of asking it to compare the entire outfit.' },
-  { title: 'Visual comparison', tools: 'Marqo FashionSigLIP', body: 'Marqo FashionSigLIP compares clothing visually to find similar pieces. This stage identifies resemblance to the selected garment; it is separate from deciding which available alternative works for the look.' },
-  { title: 'Candidate matching', tools: 'Building with Jev', body: 'We’re building the matching stage with Jev to connect the reference piece to available options. The intended result is a set of replacements someone can explore without restarting the outfit search.' },
-], true);

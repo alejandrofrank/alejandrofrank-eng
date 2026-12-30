@@ -1,13 +1,13 @@
 {
   "id": "cortexlabs",
   "title": "CortexLabs",
-  "role": "Founder & Principal Engineer",
+  "role": "Data AI Engineer",
   "period": "Jun 2023 – Present",
   "category": "project",
   "freelance": false,
   "umbrella": true,
   "via": "",
-  "summary": "Founded my own data & AI consultancy and product studio. Delivered enterprise engagements across the EU (Sanofi, Adevinta, Permira, and focused freelance clients) under CortexLabs, and now building live AI and data products full time — including Bakiano, Vesti, multi-agent workflows, and MCP tooling.",
+  "summary": "Independent data & AI consultancy and product studio. Delivered enterprise engagements across the EU (Sanofi, Adevinta, Permira, and focused freelance clients) under CortexLabs, and now building live AI and data products full time, including Bakiano, Prover, multi-agent workflows, and MCP tooling.",
   "nodes": [
     {
       "id": "problems",
@@ -33,7 +33,7 @@
       "kind": "science",
       "x": 0.37,
       "y": 0.73,
-      "sublabel": "Bakiano · Vesti · MCP",
+      "sublabel": "Bakiano · Prover · MCP",
       "color": ""
     },
     {
@@ -100,7 +100,7 @@
   "beats": [
     {
       "title": "One independent studio since 2023",
-      "caption": "Started CortexLabs in mid-2023 to own data and AI engineering end to end — from discovery and architecture to production.",
+      "caption": "Started CortexLabs in mid-2023 to own data and AI engineering end to end, from discovery and architecture to production.",
       "nodes": [
         "problems"
       ],
@@ -118,7 +118,7 @@
     },
     {
       "title": "Own products & agentic tooling",
-      "caption": "Built independent products on the same engineering spine — Bakiano's daily market-intelligence platform, Vesti, multi-agent workflows, and open-source MCP tooling.",
+      "caption": "Built independent products on the same engineering spine: Bakiano's daily market-intelligence platform, Prover, multi-agent workflows, and open-source MCP tooling.",
       "nodes": [
         "studio"
       ],

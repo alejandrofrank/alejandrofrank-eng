@@ -1,4 +1,4 @@
-"""CortexLabs — independent AI & data engineering consultancy and product studio.
+"""CortexLabs: independent AI & data engineering consultancy and product studio.
 
 Running since mid-2023: enterprise client delivery (Sanofi, Adevinta, Permira,
 plus focused engagements for Airbus, Loewe, Novartis and Xing) alongside own
@@ -7,24 +7,25 @@ live products and agentic tooling.
 
 from resume.scene import Scene, Node, Flow, Beat
 
+
 scene = Scene(
     id="cortexlabs",
     title="CortexLabs",
-    role="Founder & Principal Engineer",
+    role="Data AI Engineer",
     period="Jun 2023 – Present",
     category="project",
     umbrella=True,
     summary=(
-        "Founded my own data & AI consultancy and product studio. Delivered "
+        "Independent data & AI consultancy and product studio. Delivered "
         "enterprise engagements across the EU (Sanofi, Adevinta, Permira, and "
         "focused freelance clients) under CortexLabs, and now building live "
-        "AI and data products full time — including Bakiano, Vesti, "
+        "AI and data products full time, including Bakiano, Prover, "
         "multi-agent workflows, and MCP tooling."
     ),
     nodes=[
         Node("problems", "Client & product problems", "source", 0.07, 0.5, "ambiguous · end-to-end"),
         Node("enterprise", "Enterprise delivery", "core", 0.37, 0.27, "Sanofi · Adevinta · Permira"),
-        Node("studio", "Products & agents", "science", 0.37, 0.73, "Bakiano · Vesti · MCP"),
+        Node("studio", "Products & agents", "science", 0.37, 0.73, "Bakiano · Prover · MCP"),
         Node("systems", "Data & AI spine", "core", 0.67, 0.5, "pipelines · LLMs · evals"),
         Node("production", "Live in production", "sink", 0.93, 0.5, "teams & end users"),
     ],
@@ -39,7 +40,7 @@ scene = Scene(
         Beat(
             "One independent studio since 2023",
             "Started CortexLabs in mid-2023 to own data and AI engineering "
-            "end to end — from discovery and architecture to production.",
+            "end to end, from discovery and architecture to production.",
             nodes=["problems"],
         ),
         Beat(
@@ -51,8 +52,8 @@ scene = Scene(
         ),
         Beat(
             "Own products & agentic tooling",
-            "Built independent products on the same engineering spine — "
-            "Bakiano's daily market-intelligence platform, Vesti, multi-agent "
+            "Built independent products on the same engineering spine: "
+            "Bakiano's daily market-intelligence platform, Prover, multi-agent "
             "workflows, and open-source MCP tooling.",
             nodes=["studio"],
             flows=["f_stu"],

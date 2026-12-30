@@ -3,7 +3,7 @@ import { SITE, LINKS } from '../content';
 import { FAVICON } from '../favicon';
 import { FONTS_LINK } from '../ui';
 import { esc } from '../panels/helpers';
-import { bakianoTechnical, vestiTechnical } from '../panels/technical';
+import { bakianoTechnical } from '../panels/technical';
 import { PROJECTS, projectPath, type Project } from './catalog';
 import { readingStyles } from './styles';
 import { appearanceStyles, type PortfolioView } from '../appearance';
@@ -53,7 +53,7 @@ export function renderProjectPage(slug: string, origin: string, view: PortfolioV
   const next = PROJECTS[index + 1];
   const inspector = projectInspector(slug);
   const inspectorLabel = slug === 'catalog-match-lab' ? 'Try the matcher' : 'Compare rendering methods';
-  const technical = project.slug === 'bakiano' ? bakianoTechnical() : project.slug === 'vesti' ? vestiTechnical() : '';
+  const technical = project.slug === 'bakiano' ? bakianoTechnical() : '';
   const run = project.repo ? `<section aria-labelledby="run-title"><h2 id="run-title">Run it locally</h2><p>Node.js 22 or newer. The default lab needs no API key or cloud account.</p><pre class="run-block"><code>git clone https://github.com/alejandrofrank/${esc(project.repo)}.git
 cd ${esc(project.repo)}
 npm run dev</code></pre><p class="run-note">Then open <code>http://127.0.0.1:${project.port}</code>. Follow the repository for optional integrations and verification commands.</p></section>` : '';

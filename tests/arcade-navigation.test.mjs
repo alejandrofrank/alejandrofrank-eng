@@ -13,7 +13,7 @@ const { renderIdentityGame, renderGarmentGame } = await import(`data:text/javasc
 const stations = [
   ['catalog-match-lab', 'Catalog Customs'],
   ['bakiano', 'Basket Run'],
-  ['vesti', 'Complete the rack'],
+  ['prover', 'Complete the rack'],
 ];
 const fixture = `
   <nav aria-label="Portfolio view"><a class="view-choice" data-view="original" href="/">Original</a><a class="view-choice" data-view="tech" href="/tech">Tech</a><a class="view-choice" data-view="arcade" href="/play">Arcade</a></nav>
@@ -23,7 +23,7 @@ const fixture = `
   <div class="station-panels">
     <section id="concept-catalog-match-lab" data-station-panel="catalog-match-lab" aria-labelledby="catalog-panel-title"><span class="console-slot">03 / Catalog Match</span><h2 id="catalog-panel-title">Catalog Customs</h2>${renderIdentityGame()}</section>
     <section id="concept-bakiano" data-station-panel="bakiano" aria-labelledby="basket-panel-title"><span class="console-slot">01 / Bakiano</span><h2 id="basket-panel-title">Basket Run</h2><label>Saved basket note <input id="basket-note"></label></section>
-    <section id="concept-vesti" data-station-panel="vesti" aria-labelledby="vesti-panel-title"><span class="console-slot">06 / Vesti</span><h2 id="vesti-panel-title">Complete the rack</h2>${renderGarmentGame()}</section>
+    <section id="concept-prover" data-station-panel="prover" aria-labelledby="prover-panel-title"><span class="console-slot">06 / Prover</span><h2 id="prover-panel-title">Complete the rack</h2>${renderGarmentGame()}</section>
   </div>
   <details id="image-inspector"><summary>Image inspector</summary><div id="image-demo" hidden><div id="image-demo-controls"></div><span id="image-demo-status"></span><button id="image-repeat" type="button">Repeat</button><div id="image-evidence" hidden></div><canvas id="image-source"></canvas><canvas id="image-plain"></canvas><canvas id="image-dithered"></canvas></div></details>
   <div id="match-demo" hidden><form id="match-form"><input id="match-request" value="Loma whole milk 1 L"><input id="match-candidate" value="Loma whole milk 1000 ml"></form><span id="match-baseline"></span><span id="match-decision"></span><span id="match-reason"></span><div id="match-identity"></div><table><tbody id="match-checks"></tbody></table></div>`;
@@ -114,56 +114,56 @@ test('leaving a different cabinet keeps that selection instead of returning to t
   await settle();
   assertFloor('bakiano');
   assert.equal(el('.view-choice[data-view="tech"]').getAttribute('href'), '/tech?view=tech#bakiano');
-  clickCabinet('vesti');
-  assertOpen('vesti', 'Complete the rack');
+  clickCabinet('prover');
+  assertOpen('prover', 'Complete the rack');
   cancelDialog();
   await settle();
-  assertFloor('vesti');
+  assertFloor('prover');
   clickCabinet('bakiano');
   assert.equal(el('#basket-note').value, 'Keep my selected products');
 });
 
 test('radio selection and Enter open the selected cabinet with a working exit target', async () => {
   await mount();
-  const selected = radio('vesti');
+  const selected = radio('prover');
   selected.checked = true;
   selected.focus();
   selected.dispatchEvent(new win.Event('change', { bubbles: true }));
-  assert.equal(location.hash, '#vesti');
+  assert.equal(location.hash, '#prover');
   assert.equal(el('#arcade-screen').open, false);
   const enter = new win.KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true });
   selected.dispatchEvent(enter);
   assert.equal(enter.defaultPrevented, true);
-  assertOpen('vesti', 'Complete the rack');
+  assertOpen('prover', 'Complete the rack');
   cancelDialog();
   await settle();
-  assertFloor('vesti');
+  assertFloor('prover');
 });
 
 test('a direct concept link opens its cabinet and exits without navigating away', async () => {
-  await mount('#concept-vesti');
-  assertOpen('vesti', 'Complete the rack');
+  await mount('#concept-prover');
+  assertOpen('prover', 'Complete the rack');
   const historyLength = history.length;
   el('.screen-exit').click();
   await settle();
-  assertFloor('vesti');
+  assertFloor('prover');
   assert.equal(history.length, historyLength, 'direct-link exit replaces the route instead of creating history');
   assert.equal(location.pathname, '/play');
 });
 
 test('browser Back closes and Forward reopens the same live game', async () => {
   await mount('#catalog-match-lab');
-  clickCabinet('vesti');
-  assertOpen('vesti', 'Complete the rack');
+  clickCabinet('prover');
+  assertOpen('prover', 'Complete the rack');
   el('[data-option="2"]').click();
   el('[data-garment-check]').click();
   assert.match(el('[data-garment-feedback]').textContent, /Rack cleared/);
   history.back();
   await settle();
-  assertFloor('vesti');
+  assertFloor('prover');
   history.forward();
   await settle();
-  assertOpen('vesti', 'Complete the rack');
+  assertOpen('prover', 'Complete the rack');
   assert.match(el('[data-garment-feedback]').textContent, /Rack cleared/);
   assert.equal(el('[data-garment-next]').hidden, false);
 });

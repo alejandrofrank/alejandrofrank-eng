@@ -35,11 +35,11 @@ const sketches: Record<string, { caption: string; body: string }> = {
     '<g class="sketch-node"><rect x="45" y="30" width="188" height="170" rx="8"/><circle cx="184" cy="72" r="17" class="sketch-fill"/><path class="sketch-land" d="m58 184 55-89 30 42 22-25 56 72Z"/><text x="107" y="220" class="sketch-small">IMAGE</text></g>' +
     '<g class="sketch-node"><text x="320" y="128" text-anchor="middle" class="sketch-symbol">@</text></g>' +
     '<g class="sketch-node"><rect x="410" y="30" width="188" height="170" rx="8"/><text x="426" y="60" class="sketch-ascii"><tspan x="426" dy="0">. . . . . : o o .</tspan><tspan x="426" dy="17">. . . . . o @ @ o</tspan><tspan x="426" dy="17">. . /\\ . . : o .</tspan><tspan x="426" dy="17">. /##\\ . . . . .</tspan><tspan x="426" dy="17">./####\\ ./\\. . .</tspan><tspan x="426" dy="17">/######V####\\. .</tspan><tspan x="426" dy="17">##############\\.</tspan><tspan x="426" dy="17">################</tspan></text><text x="483" y="220" class="sketch-small">TEXT</text></g>' },
-  vesti: { caption: 'Planned flow: keep the outfit, replace one piece.', body:
+  prover: { caption: 'Realistic take-home work. Show how candidates build with AI.', body:
     wire('M215 110H277M362 110H425') +
-    '<g class="sketch-node"><path class="sketch-carton" d="m121 38-42 24 21 39 22-12v74h91V89l22 12 21-39-43-24c-25 24-65 24-92 0Z"/><path class="sketch-land" d="m130 173-9 48h34l13-29 12 29h34l-10-48Z"/></g>' +
-    '<g class="sketch-node"><rect x="277" y="74" width="85" height="72" rx="8"/><text x="288" y="106" class="sketch-small">selected</text><text x="297" y="127" class="sketch-label">piece</text></g>' +
-    box(425, 30, 195, 'Visual similarity', 'compare alternatives') + box(425, 135, 195, 'Outfit context', 'retain the intent') },
+    box(40, 74, 175, 'Take-home work', 'realistic task') +
+    box(277, 74, 85, 'AI setup', 'how they build') +
+    box(425, 74, 175, 'Hiring team', 'sees the work') },
 };
 
 export function renderProjectExplorer(): string {

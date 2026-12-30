@@ -82,7 +82,7 @@ export async function renderPage(env: Env, origin: string): Promise<string> {
   // Keep the original product panels and presentation, with the newer public
   // labs in the same expandable list. Full engineering stories live in Tech.
   const projectCards = PROJECTS.map((project, index) => {
-    const panelIndex = PANELS.findIndex(panel => panel.key === (project.slug === 'vesti' ? 'jev' : project.slug));
+    const panelIndex = PANELS.findIndex(panel => panel.key === project.slug);
     const body = panelIndex >= 0 ? cards[panelIndex] : card({
       key: project.slug, title: project.title, n: index + 1, span2: true,
       body: `<p class="project-eyebrow">${esc(project.status)}</p><p class="v-headline">${esc(project.question)}</p><p class="v-blurb">${esc(project.summary)}</p><div class="v-actions"><a class="v-action" href="${projectPath(project)}">Read the project →</a>${project.links.map(link => `<a class="v-action" href="${esc(link.href.startsWith("#") ? projectPath(project) + link.href : link.href)}" target="_blank" rel="noopener noreferrer">${esc(link.label)} ↗</a>`).join('')}</div>`,

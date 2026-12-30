@@ -14,7 +14,7 @@ The gradient uses lighter effects by default, with no background animation, blur
 - **Tech homepage:** a compact overview of all seven projects and recent experience. About and contact open inline, and direct section links open the corresponding content.
 - **Tech project explorer:** `/tech` has seven selectable projects, each with its own system sketch, color and animated entrance. Use the project rail, arrow keys or previous/next controls; the selected project stays in the URL and carries into the arcade. “Read as a list” restores the complete reading index.
 - **View picker:** three visible links with distinct icons and a highlighted current view. One click switches between Original, Tech and Arcade; the selected project carries across all three. The control expands to the available width on phones.
-- **Project pages:** `/projects/:slug` explains the problem, approach, inspectable evidence and limitations. Three runnable labs include local setup instructions. Bakiano and Vesti retain their technical walkthroughs.
+- **Project pages:** `/projects/:slug` explains the problem, approach, inspectable evidence and limitations. Three runnable labs include local setup instructions. Bakiano retains its technical walkthrough; Prover links out to the live product.
 - **Experience:** a career timeline with role-by-role system diagrams and written explanations.
 - **Live activity:** a GitHub contribution calendar fetched at the edge, with a profile link available if the API is unavailable.
 - **Reading interface:** compact titles, direct project links, keyboard navigation, responsive layouts and print styles. Reading the projects requires no JavaScript.
@@ -74,7 +74,7 @@ Existing tests remain available for debugging with `npm test`, and TypeScript di
 
 ## Status
 
-Projects described inside the portfolio have their own status. Bakiano is live, the three engineering labs run locally, Image to Pixels is a live browser tool for pixels, dithering and ASCII, and Vesti is in development. Branch changes can be reviewed locally before deployment.
+Projects described inside the portfolio have their own status. Bakiano is live, Prover is live at tryprover.com, the three engineering labs run locally, and Image to Pixels is a live browser tool for pixels, dithering and ASCII. Branch changes can be reviewed locally before deployment.
 
 ### Updating the interactive agent demo
 
